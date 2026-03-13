@@ -1,0 +1,28 @@
+# Data
+data/
+data.zip
+
+# Model checkpoints
+checkpoints/
+
+# Weights & Biases
+wandb/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Claude Code
+.claude/
+
+# VS Code
+.vscode/
